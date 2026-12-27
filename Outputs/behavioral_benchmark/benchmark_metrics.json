@@ -1,0 +1,90 @@
+{
+  "selected_model": "Logistic Regression",
+  "features": [
+    "hour",
+    "month",
+    "duration_capped",
+    "duration_log",
+    "start_station_popularity",
+    "is_weekend",
+    "is_rush_hour",
+    "is_round_trip",
+    "is_top_start_station",
+    "day_of_week",
+    "season",
+    "time_of_day",
+    "duration_category",
+    "Start Station Name"
+  ],
+  "positive_class": "CASUAL",
+  "validation": [
+    {
+      "model": "Logistic Regression",
+      "split": "validation",
+      "accuracy": 0.8468825247543852,
+      "balanced_accuracy": 0.8311614299121057,
+      "casual_precision": 0.31899020178068094,
+      "casual_recall": 0.8124608284428237,
+      "casual_f1": 0.45811446837903397,
+      "roc_auc": 0.911428083876033,
+      "average_precision": 0.511337525262978
+    },
+    {
+      "model": "Histogram Gradient Boosting",
+      "split": "validation",
+      "accuracy": 0.8434987256853271,
+      "balanced_accuracy": 0.836635397658817,
+      "casual_precision": 0.31603255849335465,
+      "casual_recall": 0.8284713121759444,
+      "casual_f1": 0.45753258706271976,
+      "roc_auc": 0.9132175638009279,
+      "average_precision": 0.5145466389100106
+    },
+    {
+      "model": "Random Forest",
+      "split": "validation",
+      "accuracy": 0.8364474421792483,
+      "balanced_accuracy": 0.8231632518215144,
+      "casual_precision": 0.30263551322028104,
+      "casual_recall": 0.8073614039086092,
+      "casual_f1": 0.4402466872757212,
+      "roc_auc": 0.9048734731599752,
+      "average_precision": 0.49583319772680867
+    },
+    {
+      "model": "Majority baseline",
+      "split": "validation",
+      "accuracy": 0.9203366097102097,
+      "balanced_accuracy": 0.5,
+      "casual_precision": 0.0,
+      "casual_recall": 0.0,
+      "casual_f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.07966339028979028
+    }
+  ],
+  "test": [
+    {
+      "model": "Majority baseline",
+      "split": "test",
+      "accuracy": 0.9123004891867434,
+      "balanced_accuracy": 0.5,
+      "casual_precision": 0.0,
+      "casual_recall": 0.0,
+      "casual_f1": 0.0,
+      "roc_auc": 0.5,
+      "average_precision": 0.08769951081325657
+    },
+    {
+      "model": "Logistic Regression",
+      "split": "test",
+      "accuracy": 0.7932563050007213,
+      "balanced_accuracy": 0.821427284214502,
+      "casual_precision": 0.27882194317646486,
+      "casual_recall": 0.855590449130153,
+      "casual_f1": 0.42058319039451114,
+      "roc_auc": 0.9021526064879556,
+      "average_precision": 0.5295270443672666
+    }
+  ]
+}
